@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover practical digital planners, business templates, marketing resources, free downloads, AI tools and hand-picked shopping deals at HomiesDeals4U.">
+  <meta name="theme-color" content="#071B49">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HomiesDeals4U | Digital Products, Business Templates &amp; Shopping Deals">
+  <meta property="og:description" content="Practical digital resources, free downloads, AI tools and hand-picked shopping deals. Smart Deals. Real Value.">
+  <title>HomiesDeals4U | Digital Products, Business Templates &amp; Shopping Deals</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23071B49'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='25' fill='white'%3EHD%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #071B49;
+      --blue: #0866E8;
+      --blue-dark: #0756c4;
+      --pale: #EEF5FF;
+      --white: #FFFFFF;
+      --ink: #14213D;
+      --muted: #65738B;
+      --gold: #D5AE63;
+      --line: #DEE7F3;
+      --green: #087A58;
+      --shadow: 0 18px 48px rgba(7, 27, 73, .09);
+      --radius: 18px;
+      --wrap: 1160px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body {
+      margin: 0;
+      background: var(--white);
+      color: var(--ink);
+      font: 16px/1.6 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button:focus-visible, a:focus-visible, input:focus-visible {
+      outline: 3px solid rgba(8, 102, 232, .36);
+      outline-offset: 3px;
+    }
+    img, svg { display: block; }
+    .wrap { width: min(var(--wrap), calc(100% - 40px)); margin-inline: auto; }
+    .skip-link {
+      position: absolute; left: 12px; top: -60px; z-index: 20;
+      padding: 10px 14px; border-radius: 8px; background: var(--white); color: var(--navy);
+    }
+    .skip-link:focus { top: 12px; }
+    .announcement {
+      padding: 8px 16px; background: var(--navy); color: #EAF1FF;
+      text-align: center; font-size: 12px; letter-spacing: .01em;
+    }
+    .site-header {
+      position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.97);
+      border-bottom: 1px solid rgba(222,231,243,.9); backdrop-filter: blur(14px);
+    }
+    .header-inner { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; flex: 0 0 auto; color: var(--navy); }
+    .brand-mark {
+      position: relative; display: grid; place-items: center; width: 43px; height: 43px;
+      border-radius: 13px; background: var(--navy); color: var(--white);
+      font-size: 17px; font-weight: 900; letter-spacing: -1.5px; box-shadow: 0 5px 13px rgba(7,27,73,.18);
+    }
+    .brand-mark::after {
+      content: ""; position: absolute; right: 6px; top: 6px; width: 7px; height: 7px;
+      border-radius: 50%; background: var(--gold);
+    }
+    .brand-name { display: block; font-size: 16px; line-height: 1.15; font-weight: 850; letter-spacing: -.45px; }
+    .brand-tagline { display: block; margin-top: 4px; color: var(--muted); font-size: 9px; font-weight: 800; letter-spacing: 1.15px; }
+    .main-nav { display: flex; align-items: center; gap: clamp(12px, 1.7vw, 22px); }
+    .main-nav a { color: #3F4E68; font-size: 12px; font-weight: 650; white-space: nowrap; transition: color .18s ease; }
+    .main-nav a:hover { color: var(--blue); }
+    .header-cta { flex: 0 0 auto; }
+    .menu-toggle {
+      display: none; width: 44px; height: 44px; padding: 10px; border: 1px solid var(--line);
+      border-radius: 12px; background: var(--white); color: var(--navy); cursor: pointer;
+    }
+    .menu-toggle span { display: block; width: 19px; height: 2px; margin: 4px auto; border-radius: 2px; background: currentColor; transition: transform .18s ease; }
+    .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3px) rotate(45deg); }
+    .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3px) rotate(-45deg); }
+    .btn {
+      min-height: 46px; display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      padding: 12px 19px; border: 1px solid transparent; border-radius: 11px;
+      background: var(--blue); color: var(--white); font-size: 13px; line-height: 1.25; font-weight: 800;
+      box-shadow: 0 8px 20px rgba(8,102,232,.19); transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+      cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-2px); background: var(--blue-dark); box-shadow: 0 12px 25px rgba(8,102,232,.24); }
+    .btn-outline { background: var(--white); color: var(--navy); border-color: #CBD9EC; box-shadow: none; }
+    .btn-outline:hover { background: var(--pale); color: var(--navy); border-color: #A9C6EF; box-shadow: none; }
+    .btn-light { background: var(--white); color: var(--navy); box-shadow: none; }
+    .btn-light:hover { background: var(--pale); color: var(--navy); }
+    .btn-small { min-height: 39px; padding: 9px 13px; border-radius: 9px; font-size: 11px; }
+
+    .hero {
+      position: relative; overflow: hidden; padding: 74px 0 72px;
+      background:
+        radial-gradient(ellipse at 82% 25%, rgba(213,174,99,.13), transparent 28%),
+        radial-gradient(ellipse at 8% 95%, rgba(8,102,232,.08), transparent 32%),
+        linear-gradient(116deg, #F5F8FE 0%, #FFFFFF 55%, #EEF5FF 100%);
+    }
+    .hero::after {
+      content: ""; position: absolute; right: -170px; bottom: -270px; width: 540px; height: 540px;
+      border: 1px solid rgba(8,102,232,.08); border-radius: 50%; pointer-events: none;
+    }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(360px, .92fr); gap: 55px; align-items: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 999px;
+      background: #E5EFFF; color: var(--blue); font-size: 10px; font-weight: 850; letter-spacing: 1.1px; text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+    .hero h1 {
+      max-width: 700px; margin: 19px 0 16px; color: var(--navy);
+      font-size: clamp(43px, 5.2vw, 66px); line-height: 1.04; letter-spacing: -3.2px; font-weight: 850;
+    }
+    .hero h1 em { color: var(--blue); font-style: normal; }
+    .hero-copy { max-width: 590px; margin: 0; color: #53627B; font-size: 16px; line-height: 1.75; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 26px; }
+    .hero-note { display: flex; align-items: center; gap: 8px; margin-top: 20px; color: var(--muted); font-size: 11px; }
+    .hero-note svg { flex: 0 0 auto; color: var(--green); }
+    .hero-art {
+      position: relative; min-height: 365px; display: grid; place-items: center;
+      isolation: isolate;
+    }
+    .art-orbit { position: absolute; width: 325px; height: 325px; border-radius: 50%; background: #E7F0FF; z-index: -2; }
+    .art-orbit::after { content: ""; position: absolute; inset: 20px; border: 1px dashed rgba(8,102,232,.2); border-radius: inherit; }
+    .art-glow { position: absolute; width: 280px; height: 280px; border-radius: 50%; background: rgba(8,102,232,.12); filter: blur(28px); z-index: -3; }
+    .showcase-sheet {
+      position: absolute; width: 224px; height: 284px; padding: 17px; border: 1px solid #E1E9F5;
+      border-radius: 19px; background: var(--white); box-shadow: 0 22px 50px rgba(7,27,73,.15);
+    }
+    .sheet-back { transform: translate(51px, -12px) rotate(9deg); }
+    .sheet-mid { transform: translate(-45px, -3px) rotate(-8deg); }
+    .sheet-front { z-index: 2; transform: translate(2px, 14px) rotate(1deg); }
+    .sheet-topline { display: flex; justify-content: space-between; align-items: center; color: var(--blue); font-size: 9px; font-weight: 850; letter-spacing: 1px; text-transform: uppercase; }
+    .sheet-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+    .sheet-title { max-width: 165px; margin: 24px 0 7px; color: var(--navy); font-size: 22px; line-height: 1.06; font-weight: 850; letter-spacing: -.8px; }
+    .sheet-caption { color: var(--muted); font-size: 9px; }
+    .sheet-lines { display: grid; gap: 8px; margin-top: 20px; }
+    .sheet-line { height: 6px; border-radius: 9px; background: #EDF2F9; }
+    .sheet-line:nth-child(2) { width: 77%; }
+    .sheet-line:nth-child(3) { width: 88%; }
+    .sheet-checks { display: flex; gap: 7px; margin-top: 16px; }
+    .sheet-checks i { width: 36px; height: 32px; border-radius: 8px; background: #EFF5FF; }
+    .sheet-checks i:nth-child(2) { background: #F7F1E5; }
+    .sheet-checks i:nth-child(3) { background: #E9F5EF; }
+    .art-pill {
+      position: absolute; z-index: 3; display: flex; align-items: center; gap: 9px; padding: 10px 13px;
+      border: 1px solid rgba(222,231,243,.9); border-radius: 13px; background: rgba(255,255,255,.96);
+      box-shadow: 0 10px 25px rgba(7,27,73,.1); color: var(--navy); font-size: 10px; font-weight: 800;
+    }
+    .art-pill span:first-child { display: grid; place-items: center; width: 27px; height: 27px; border-radius: 8px; background: var(--pale); color: var(--blue); font-size: 15px; }
+    .pill-top { top: 47px; right: 0; }
+    .pill-bottom { bottom: 40px; left: 0; }
+    .trust-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 34px; }
+    .trust-item { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border: 1px solid #E3EAF5; border-radius: 13px; background: rgba(255,255,255,.8); }
+    .trust-icon { display: grid; place-items: center; flex: 0 0 auto; width: 34px; height: 34px; border-radius: 10px; background: #EAF2FF; color: var(--blue); }
+    .trust-item strong { display: block; color: var(--navy); font-size: 11px; line-height: 1.3; }
+    .trust-item small { display: block; margin-top: 2px; color: var(--muted); font-size: 9px; line-height: 1.4; }
+
+    .section { padding: 72px 0; }
+    .section-soft { background: #F8FAFD; }
+    .section-dark { background: var(--navy); color: var(--white); }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 27px; }
+    .section-kicker { margin: 0 0 7px; color: var(--blue); font-size: 10px; font-weight: 850; letter-spacing: 1.4px; text-transform: uppercase; }
+    .section-dark .section-kicker { color: #A9C9FF; }
+    .section h2 { margin: 0; color: var(--navy); font-size: clamp(28px, 3.2vw, 38px); line-height: 1.14; letter-spacing: -1.3px; }
+    .section-dark h2 { color: var(--white); }
+    .section-intro { max-width: 620px; margin: 9px 0 0; color: var(--muted); font-size: 14px; }
+    .section-dark .section-intro { color: #C4D2E9; }
+    .categories { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .category-card {
+      display: block; min-height: 165px; padding: 20px; border: 1px solid var(--line); border-radius: 16px;
+      background: var(--white); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+    .category-card:hover { transform: translateY(-4px); border-color: #B5CCED; box-shadow: var(--shadow); }
+    .category-icon { display: grid; place-items: center; width: 43px; height: 43px; margin-bottom: 16px; border-radius: 13px; background: var(--pale); color: var(--blue); }
+    .category-card strong { display: block; color: var(--navy); font-size: 13px; line-height: 1.35; }
+    .category-card small { display: block; margin-top: 5px; color: var(--muted); font-size: 10px; line-height: 1.5; }
+    .cat-arrow { display: inline-block; margin-top: 11px; color: var(--blue); font-size: 11px; font-weight: 800; }
+
+    .featured-wrap { padding-bottom: 24px; }
+    .featured-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 17px; }
+    .featured-card {
+      position: relative; display: grid; grid-template-columns: 152px minmax(0, 1fr); min-height: 192px;
+      overflow: hidden; border: 1px solid #D6E3F5; border-radius: 19px; background: var(--white);
+      box-shadow: 0 10px 32px rgba(7,27,73,.06); transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .featured-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .featured-cover { position: relative; display: grid; place-items: center; overflow: hidden; background: linear-gradient(145deg, #071B49, #0E53B5); color: var(--white); }
+    .featured-card:nth-child(2) .featured-cover { background: linear-gradient(145deg, #172B67, #0866E8); }
+    .featured-cover::before, .featured-cover::after { content: ""; position: absolute; border: 1px solid rgba(255,255,255,.19); border-radius: 50%; }
+    .featured-cover::before { width: 180px; height: 180px; right: -90px; top: -45px; }
+    .featured-cover::after { width: 120px; height: 120px; right: -59px; top: -15px; }
+    .cover-number { position: relative; z-index: 1; font-size: 42px; line-height: 1; font-weight: 900; letter-spacing: -2px; }
+    .cover-label { position: absolute; left: 13px; bottom: 13px; color: #D9E7FF; font-size: 8px; font-weight: 850; letter-spacing: 1.1px; text-transform: uppercase; }
+    .featured-info { display: flex; flex-direction: column; align-items: flex-start; padding: 17px 18px; }
+    .featured-badge { display: inline-flex; align-items: center; gap: 5px; color: #8A671E; font-size: 8px; font-weight: 900; letter-spacing: .9px; text-transform: uppercase; }
+    .featured-info h3 { margin: 8px 0 6px; color: var(--navy); font-size: 16px; line-height: 1.3; }
+    .featured-info p { margin: 0 0 12px; color: var(--muted); font-size: 10px; line-height: 1.5; }
+    .featured-foot { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: auto; }
+    .featured-price { color: var(--navy); font-size: 16px; font-weight: 900; }
+
+    .toolbar { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 15px; margin: 25px 0 22px; }
+    .filter-list { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
+    .filter-btn {
+      min-height: 36px; padding: 8px 12px; border: 1px solid #DCE5F2; border-radius: 999px;
+      background: var(--white); color: #4C5B73; font-size: 10px; font-weight: 750; cursor: pointer;
+      transition: background .16s ease, border-color .16s ease, color .16s ease;
+    }
+    .filter-btn:hover { border-color: #AFC7E9; color: var(--blue); }
+    .filter-btn[aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: var(--white); }
+    .search-wrap { position: relative; }
+    .search-wrap svg { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); color: #8190A8; pointer-events: none; }
+    .search {
+      width: 100%; min-height: 44px; padding: 10px 13px 10px 39px;
+      border: 1px solid #DCE5F2; border-radius: 11px; background: var(--white);
+      color: var(--ink); font-size: 12px; outline: none; transition: border-color .16s ease, box-shadow .16s ease;
+    }
+    .search:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(8,102,232,.1); }
+    .result-count { margin: -8px 0 17px; color: var(--muted); font-size: 10px; }
+    .products-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 15px; }
+    .product-card {
+      display: flex; min-width: 0; flex-direction: column; overflow: hidden; border: 1px solid var(--line);
+      border-radius: 16px; background: var(--white); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+    .product-card:hover { transform: translateY(-4px); border-color: #C7D7EF; box-shadow: 0 14px 35px rgba(7,27,73,.09); }
+    .product-visual {
+      position: relative; display: grid; place-items: center; height: 132px; overflow: hidden;
+      background: linear-gradient(140deg, #EDF4FF 0%, #DFEAFC 100%);
+    }
+    .product-visual::before { content: ""; position: absolute; width: 130px; height: 130px; border: 1px solid rgba(8,102,232,.13); border-radius: 50%; transform: translate(58px, 25px); }
+    .product-visual::after { content: ""; position: absolute; width: 90px; height: 90px; border: 1px solid rgba(8,102,232,.12); border-radius: 50%; transform: translate(58px, 25px); }
+    .product-card[data-category="marketing"] .product-visual { background: linear-gradient(140deg, #EDF5FF, #E9E9FF); }
+    .product-card[data-category="planners"] .product-visual { background: linear-gradient(140deg, #EDF7F3, #E6F3F4); }
+    .product-card[data-category="guides"] .product-visual { background: linear-gradient(140deg, #F8F3E9, #F4EBDD); }
+    .product-card.is-free .product-visual { background: linear-gradient(140deg, #ECF8F2, #E5F5EF); }
+    .product-visual .art-number { position: relative; z-index: 1; color: var(--navy); font-size: 35px; line-height: 1; font-weight: 900; letter-spacing: -1.5px; }
+    .product-visual .art-glyph { position: absolute; z-index: 1; right: 18px; bottom: 14px; display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid rgba(255,255,255,.8); border-radius: 11px; background: rgba(255,255,255,.76); color: var(--blue); font-size: 15px; font-weight: 850; box-shadow: 0 3px 12px rgba(7,27,73,.08); }
+    .product-visual .cover-eyebrow { position: absolute; z-index: 1; top: 14px; left: 15px; color: #506583; font-size: 8px; font-weight: 900; letter-spacing: 1px; text-transform: uppercase; }
+    .free-stamp { position: absolute; z-index: 2; top: 11px; right: 11px; padding: 5px 8px; border-radius: 999px; background: #DFF3E9; color: #087A58; font-size: 8px; font-weight: 900; letter-spacing: .6px; }
+    .product-body { display: flex; flex: 1; flex-direction: column; padding: 15px; }
+    .product-meta { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 9px; }
+    .product-category { color: var(--blue); font-size: 8px; font-weight: 900; letter-spacing: .8px; text-transform: uppercase; }
+    .product-kind { color: var(--muted); font-size: 8px; font-weight: 700; }
+    .product-body h3 { margin: 0 0 7px; color: var(--navy); font-size: 13px; line-height: 1.35; letter-spacing: -.1px; }
+    .product-body p { flex: 1; margin: 0 0 14px; color: var(--muted); font-size: 10px; line-height: 1.6; }
+    .product-bottom { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 11px; border-top: 1px solid #EDF1F6; }
+    .product-price { color: var(--navy); font-size: 15px; font-weight: 900; white-space: nowrap; }
+    .product-card.is-free .product-price { color: var(--green); }
+    .buy-link { min-height: 35px; display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 8px 10px; border-radius: 8px; background: var(--blue); color: var(--white); font-size: 9px; font-weight: 850; text-align: center; transition: background .16s ease; }
+    .buy-link:hover { background: var(--blue-dark); }
+    .no-results { display: none; padding: 30px 18px; border: 1px dashed #C7D6E9; border-radius: 14px; color: var(--muted); text-align: center; font-size: 13px; }
+    .no-results strong { display: block; margin-bottom: 4px; color: var(--navy); font-size: 15px; }
+    .price-note { margin: 20px 0 0; color: var(--muted); font-size: 10px; }
+    .free-section { padding-top: 52px; }
+    .free-banner {
+      display: flex; justify-content: space-between; align-items: center; gap: 25px; margin-bottom: 21px;
+      padding: 25px 28px; border: 1px solid #D7EBDD; border-radius: 19px;
+      background: linear-gradient(110deg, #F0FAF5, #F7FBF8);
+    }
+    .free-banner .section-kicker { color: var(--green); }
+    .free-banner h2 { margin: 0; color: var(--navy); font-size: clamp(25px, 3vw, 34px); line-height: 1.15; letter-spacing: -1px; }
+    .free-banner p { margin: 8px 0 0; color: var(--muted); font-size: 12px; }
+    .free-banner .btn { flex: 0 0 auto; background: var(--green); box-shadow: 0 8px 20px rgba(8,122,88,.16); }
+    .free-banner .btn:hover { background: #06694B; }
+    .free-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; }
+    .free-resource {
+      display: flex; flex-direction: column; min-height: 168px; padding: 17px;
+      border: 1px solid #D6EBDD; border-radius: 15px; background: var(--white);
+    }
+    .free-resource .free-icon { display: grid; place-items: center; width: 35px; height: 35px; margin-bottom: 12px; border-radius: 11px; background: #E9F6EE; color: var(--green); font-weight: 900; }
+    .free-resource h3 { margin: 0 0 5px; color: var(--navy); font-size: 12px; line-height: 1.4; }
+    .free-resource p { flex: 1; margin: 0 0 12px; color: var(--muted); font-size: 9px; line-height: 1.55; }
+    .free-resource a { display: inline-flex; align-items: center; gap: 5px; color: var(--green); font-size: 10px; font-weight: 850; }
+    .free-resource a:hover { text-decoration: underline; }
+
+    .ai-panel {
+      position: relative; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 28px;
+      padding: 32px 35px; overflow: hidden; border: 1px solid rgba(255,255,255,.13); border-radius: 22px;
+      background:
+        radial-gradient(ellipse at 92% 20%, rgba(213,174,99,.17), transparent 30%),
+        linear-gradient(115deg, #071B49, #0B3279 75%, #0E4EA9);
+    }
+    .ai-panel::after { content: "✦"; position: absolute; right: 29%; top: -53px; color: rgba(255,255,255,.06); font-size: 210px; line-height: 1; pointer-events: none; }
+    .ai-panel > * { position: relative; z-index: 1; }
+    .ai-mark { display: inline-grid; place-items: center; width: 42px; height: 42px; margin-bottom: 14px; border: 1px solid rgba(255,255,255,.2); border-radius: 13px; color: #F2D895; font-size: 18px; }
+    .ai-panel h2 { max-width: 620px; font-size: clamp(26px, 3vw, 36px); }
+    .ai-panel p { max-width: 600px; margin: 9px 0 0; color: #C7D7F2; font-size: 13px; }
+    .ai-panel .btn { min-width: 204px; }
+
+    .deals-heading { margin-top: 46px; }
+    .affiliate-notice { margin: -12px 0 20px; color: var(--muted); font-size: 10px; }
+    .deals-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; }
+    .deal-card {
+      display: flex; flex-direction: column; min-height: 166px; padding: 17px;
+      border: 1px solid var(--line); border-radius: 15px; background: var(--white);
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .deal-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .deal-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .deal-icon { display: grid; place-items: center; width: 37px; height: 37px; border-radius: 11px; background: #F4F6FA; color: var(--navy); font-size: 17px; }
+    .affiliate-label { padding: 4px 7px; border-radius: 999px; background: #F1F4F8; color: #65738B; font-size: 7px; font-weight: 900; letter-spacing: .55px; text-transform: uppercase; }
+    .deal-card h3 { margin: 13px 0 5px; color: var(--navy); font-size: 12px; line-height: 1.35; }
+    .deal-card p { flex: 1; margin: 0 0 14px; color: var(--muted); font-size: 9px; line-height: 1.5; }
+    .deal-card .btn { align-self: flex-start; }
+    .physical-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+    .physical-card {
+      display: grid; grid-template-columns: 116px 1fr; min-height: 170px; overflow: hidden;
+      border: 1px solid var(--line); border-radius: 16px; background: var(--white);
+    }
+    .physical-art { display: grid; place-items: center; background: linear-gradient(140deg, #EAF2FF, #F3F6FB); color: var(--blue); font-size: 36px; }
+    .physical-card:nth-child(2) .physical-art { background: linear-gradient(140deg, #FFF4E4, #F7EEE0); color: #8A671E; }
+    .physical-copy { display: flex; flex-direction: column; align-items: flex-start; padding: 16px; }
+    .physical-copy h3 { margin: 0 0 5px; color: var(--navy); font-size: 13px; }
+    .physical-copy p { flex: 1; margin: 0 0 12px; color: var(--muted); font-size: 9px; line-height: 1.6; }
+    .trials-card {
+      display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-top: 16px;
+      padding: 20px 23px; border: 1px solid #E8E2D7; border-radius: 15px; background: #FBF8F1;
+    }
+    .trials-title { display: flex; align-items: center; gap: 13px; }
+    .trials-icon { display: grid; place-items: center; width: 39px; height: 39px; border-radius: 12px; background: #F2E8D5; color: #8A671E; }
+    .trials-title strong { display: block; color: var(--navy); font-size: 12px; }
+    .trials-title small { display: block; margin-top: 3px; color: var(--muted); font-size: 9px; }
+    .disclosure { margin-top: 22px; padding: 15px 17px; border: 1px solid rgba(255,255,255,.12); border-radius: 12px; background: rgba(255,255,255,.05); color: #CFDAEC; font-size: 10px; }
+
+    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; align-items: center; gap: 55px; }
+    .about-brand-card {
+      position: relative; display: grid; place-items: center; min-height: 270px; overflow: hidden;
+      border-radius: 22px; background: linear-gradient(140deg, #071B49, #0B4DAA); color: var(--white);
+    }
+    .about-brand-card::before, .about-brand-card::after { content: ""; position: absolute; width: 280px; height: 280px; border: 1px solid rgba(255,255,255,.15); border-radius: 50%; }
+    .about-brand-card::after { width: 220px; height: 220px; }
+    .about-mark { position: relative; z-index: 1; display: grid; place-items: center; width: 86px; height: 86px; border: 1px solid rgba(255,255,255,.38); border-radius: 25px; background: rgba(255,255,255,.1); font-size: 32px; font-weight: 900; letter-spacing: -2px; }
+    .about-mark::after { content: ""; position: absolute; width: 12px; height: 12px; right: 12px; top: 11px; border-radius: 50%; background: var(--gold); }
+    .about-copy p { color: #53627B; font-size: 14px; line-height: 1.8; }
+    .about-copy p:last-child { margin-bottom: 0; }
+    .about-motto { display: flex; align-items: center; gap: 10px; margin-top: 23px; color: var(--navy); font-size: 11px; font-weight: 900; letter-spacing: 1px; }
+    .about-motto::before { content: ""; width: 28px; height: 2px; background: var(--gold); }
+    .value-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 35px; }
+    .value-card { padding: 20px; border: 1px solid var(--line); border-radius: 15px; background: var(--white); }
+    .value-card .value-icon { display: grid; place-items: center; width: 37px; height: 37px; margin-bottom: 12px; border-radius: 11px; background: var(--pale); color: var(--blue); }
+    .value-card h3 { margin: 0 0 5px; color: var(--navy); font-size: 12px; }
+    .value-card p { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.6; }
+    .contact-panel { display: flex; align-items: center; justify-content: space-between; gap: 25px; padding: 26px; border-radius: 19px; background: var(--pale); }
+    .contact-panel h2 { margin: 0; color: var(--navy); font-size: 25px; letter-spacing: -.8px; }
+    .contact-panel p { margin: 6px 0 0; color: var(--muted); font-size: 12px; }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 9px; }
+    .social-links { display: flex; align-items: center; gap: 8px; margin-top: 23px; }
+    .social-link { display: inline-flex; align-items: center; gap: 7px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; color: #4D5C75; font-size: 10px; font-weight: 750; transition: border-color .16s ease, color .16s ease, background .16s ease; }
+    .social-link:hover { border-color: #B9CEEB; background: var(--pale); color: var(--blue); }
+    .social-link svg { width: 15px; height: 15px; }
+
+    .footer { padding: 44px 0 20px; background: #06163C; color: var(--white); }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr .8fr .9fr; gap: 40px; }
+    .footer .brand { color: var(--white); }
+    .footer .brand-mark { background: var(--blue); box-shadow: none; }
+    .footer .brand-tagline { color: #B8C8E4; }
+    .footer-about { max-width: 360px; margin: 16px 0 0; color: #B8C8E4; font-size: 11px; line-height: 1.7; }
+    .footer h2 { margin: 2px 0 13px; color: var(--white); font-size: 12px; }
+    .footer-links { display: grid; gap: 8px; }
+    .footer-links a, .footer-contact a { color: #C2D0E8; font-size: 10px; }
+    .footer-links a:hover, .footer-contact a:hover { color: var(--white); text-decoration: underline; }
+    .footer-contact { display: grid; align-content: start; gap: 8px; }
+    .footer-contact .footer-store { margin-top: 3px; color: var(--white); font-weight: 800; }
+    .footer-social { display: flex; gap: 8px; margin-top: 12px; }
+    .footer-social a { display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid #2B3F68; border-radius: 9px; color: #D4E1F7; }
+    .footer-social a:hover { background: #102A5A; color: var(--white); }
+    .footer-social svg { width: 15px; height: 15px; }
+    .footer-disclosure { max-width: 850px; margin: 26px 0 0; padding: 12px 14px; border: 1px solid #263B63; border-radius: 10px; color: #B8C8E4; font-size: 9px; line-height: 1.6; }
+    .copyright { display: flex; justify-content: space-between; gap: 12px; margin-top: 22px; padding-top: 16px; border-top: 1px solid #263B63; color: #91A5C9; font-size: 9px; }
+    .copyright a { color: #C2D0E8; }
+    .noscript { margin: 20px auto; padding: 12px; width: min(var(--wrap), calc(100% - 40px)); background: #fff3cd; color: #5D4612; border-radius: 8px; font-size: 12px; }
+    [hidden] { display: none !important; }
+
+    @media (max-width: 1020px) {
+      .main-nav { gap: 11px; }
+      .main-nav a { font-size: 11px; }
+      .hero-grid { gap: 30px; }
+      .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .deals-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 820px) {
+      html { scroll-padding-top: 80px; }
+      .header-inner { min-height: 70px; }
+      .menu-toggle { display: block; order: 3; }
+      .header-cta { margin-left: auto; }
+      .main-nav {
+        position: absolute; top: calc(100% + 1px); left: 0; right: 0; display: none;
+        align-items: stretch; gap: 0; padding: 8px 20px 14px; border-bottom: 1px solid var(--line);
+        background: var(--white); box-shadow: 0 15px 24px rgba(7,27,73,.08);
+      }
+      .main-nav.is-open { display: grid; }
+      .main-nav a { padding: 12px 5px; border-bottom: 1px solid #F0F3F8; font-size: 13px; }
+      .main-nav a:last-child { border-bottom: 0; }
+      .hero { padding: 57px 0 52px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 14px; }
+      .hero-copy { max-width: 650px; }
+      .hero-art { min-height: 340px; margin-top: 0; }
+      .categories { grid-template-columns: repeat(2, 1fr); }
+      .featured-card { grid-template-columns: 125px 1fr; }
+      .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .free-grid { grid-template-columns: repeat(2, 1fr); }
+      .deals-grid { grid-template-columns: repeat(2, 1fr); }
+      .about-grid { grid-template-columns: .8fr 1.2fr; gap: 30px; }
+      .footer-grid { grid-template-columns: 1.2fr .8fr; }
+      .footer-contact { grid-column: 1 / -1; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(var(--wrap), calc(100% - 30px)); }
+      .announcement { padding-inline: 12px; font-size: 10px; }
+      .header-inner { min-height: 66px; gap: 8px; }
+      .brand { gap: 8px; }
+      .brand-mark { width: 39px; height: 39px; border-radius: 12px; }
+      .brand-name { font-size: 14px; }
+      .brand-tagline { font-size: 8px; letter-spacing: .8px; }
+      .header-cta { min-height: 39px; padding: 9px 11px; font-size: 10px; }
+      .menu-toggle { width: 39px; height: 39px; }
+      .hero { padding: 43px 0 39px; }
+      .hero h1 { margin-top: 16px; font-size: clamp(40px, 11vw, 53px); letter-spacing: -2.4px; }
+      .hero-copy { font-size: 14px; line-height: 1.7; }
+      .hero-actions { gap: 9px; margin-top: 21px; }
+      .hero-actions .btn { flex: 1 1 160px; }
+      .hero-note { align-items: flex-start; font-size: 10px; }
+      .hero-art { min-height: 310px; }
+      .art-orbit { width: 270px; height: 270px; }
+      .showcase-sheet { width: 190px; height: 245px; padding: 15px; }
+      .sheet-front { transform: translate(2px, 11px) rotate(1deg); }
+      .sheet-title { margin-top: 20px; font-size: 19px; }
+      .sheet-lines { gap: 7px; margin-top: 16px; }
+      .pill-top { top: 23px; right: -1px; }
+      .pill-bottom { bottom: 24px; left: -1px; }
+      .trust-row { gap: 7px; margin-top: 25px; }
+      .trust-item { display: block; padding: 10px 8px; text-align: center; }
+      .trust-icon { width: 29px; height: 29px; margin: 0 auto 7px; }
+      .trust-item strong { font-size: 9px; }
+      .trust-item small { font-size: 8px; }
+      .section { padding: 50px 0; }
+      .section-head { display: block; margin-bottom: 20px; }
+      .section h2 { font-size: 29px; }
+      .section-intro { font-size: 12px; }
+      .category-card { min-height: 151px; padding: 16px; }
+      .category-icon { width: 38px; height: 38px; margin-bottom: 13px; }
+      .featured-grid { grid-template-columns: 1fr; gap: 11px; }
+      .featured-card { grid-template-columns: 112px 1fr; min-height: 169px; }
+      .featured-info { padding: 14px; }
+      .featured-info h3 { font-size: 14px; }
+      .featured-info p { font-size: 9px; }
+      .featured-price { font-size: 14px; }
+      .toolbar { grid-template-columns: 1fr; gap: 12px; margin-top: 20px; }
+      .filter-list { gap: 6px; }
+      .filter-btn { min-height: 34px; padding: 7px 10px; font-size: 9px; }
+      .search { min-height: 46px; font-size: 13px; }
+      .products-grid { gap: 9px; }
+      .product-visual { height: 108px; }
+      .product-visual .art-number { font-size: 30px; }
+      .product-body { padding: 11px; }
+      .product-meta { align-items: flex-start; flex-direction: column; gap: 3px; margin-bottom: 7px; }
+      .product-body h3 { font-size: 12px; }
+      .product-body p { font-size: 9px; margin-bottom: 11px; }
+      .product-bottom { align-items: flex-start; flex-direction: column; }
+      .product-price { font-size: 14px; }
+      .buy-link { width: 100%; min-height: 34px; }
+      .free-section { padding-top: 36px; }
+      .free-banner { display: block; padding: 21px; }
+      .free-banner h2 { font-size: 27px; }
+      .free-banner .btn { margin-top: 15px; }
+      .free-grid { gap: 9px; }
+      .free-resource { min-height: 164px; padding: 13px; }
+      .free-resource h3 { font-size: 11px; }
+      .ai-panel { grid-template-columns: 1fr; gap: 19px; padding: 24px 21px; }
+      .ai-panel .btn { justify-self: start; }
+      .ai-panel p { font-size: 11px; }
+      .deals-heading { margin-top: 37px; }
+      .deals-grid { gap: 9px; }
+      .deal-card { min-height: 157px; padding: 12px; }
+      .deal-icon { width: 33px; height: 33px; }
+      .affiliate-label { font-size: 6px; }
+      .deal-card h3 { margin-top: 10px; font-size: 11px; }
+      .deal-card p { font-size: 8px; }
+      .deal-card .btn { padding: 8px 9px; font-size: 9px; }
+      .physical-grid { grid-template-columns: 1fr; gap: 10px; }
+      .physical-card { grid-template-columns: 86px 1fr; min-height: 160px; }
+      .physical-art { font-size: 29px; }
+      .physical-copy { padding: 13px; }
+      .physical-copy h3 { font-size: 12px; }
+      .trials-card { align-items: flex-start; flex-direction: column; padding: 17px; }
+      .disclosure { font-size: 9px; }
+      .about-grid { grid-template-columns: 1fr; gap: 23px; }
+      .about-brand-card { min-height: 185px; }
+      .value-grid { grid-template-columns: 1fr; gap: 9px; margin-top: 24px; }
+      .value-card { padding: 15px; }
+      .contact-panel { align-items: flex-start; flex-direction: column; padding: 21px; }
+      .contact-panel h2 { font-size: 23px; }
+      .contact-actions { width: 100%; }
+      .contact-actions .btn { flex: 1 1 auto; }
+      .social-links { flex-wrap: wrap; gap: 7px; }
+      .social-link { padding: 8px 9px; font-size: 9px; }
+      .footer { padding-top: 36px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 25px 18px; }
+      .footer-about { font-size: 10px; }
+      .footer-contact { grid-column: auto; }
+      .copyright { flex-direction: column; gap: 4px; }
+    }
+    @media (max-width: 360px) {
+      .header-inner { gap: 5px; }
+      .brand { gap: 5px; }
+      .brand-name { font-size: 11px; letter-spacing: -.3px; }
+      .brand-tagline { font-size: 6px; letter-spacing: .35px; }
+      .header-cta { min-height: 36px; gap: 4px; padding: 8px 6px; font-size: 9px; }
+      .menu-toggle { width: 36px; height: 36px; flex: 0 0 36px; padding: 8px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announcement">Welcome to HomiesDeals4U — Discover useful digital resources and hand-picked deals.</div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="HomiesDeals4U home">
+        <span class="brand-mark" aria-hidden="true">HD</span>
+        <span><span class="brand-name">HomiesDeals4U</span><span class="brand-tagline">SMART DEALS. REAL VALUE.</span></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#products">Digital Products</a>
+        <a href="#free">Free Downloads</a>
+        <a href="#ai-tools">AI &amp; Software</a>
+        <a href="#shopping-deals">Shopping Deals</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-small header-cta" href="#products">Shop Now <span aria-hidden="true">→</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="main-nav" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-copy-block">
+            <span class="eyebrow">Practical downloads. Hand-picked finds.</span>
+            <h1>Discover More.<br><em>Save More. Do More.</em></h1>
+            <p class="hero-copy">Explore practical digital products, business templates, helpful AI tools and hand-picked shopping deals designed to help you work smarter and get more value.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#products">Explore Digital Products <span aria-hidden="true">→</span></a>
+              <a class="btn btn-outline" href="#free">Get Free Downloads</a>
+            </div>
+            <p class="hero-note">
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Digital purchases are processed and delivered through Gumroad.
+            </p>
+          </div>
+          <div class="hero-art" aria-label="Illustration of digital planners and creative resources">
+            <div class="art-glow"></div><div class="art-orbit"></div>
+            <div class="showcase-sheet sheet-back" aria-hidden="true">
+              <div class="sheet-topline"><span>Creator kit</span><i class="sheet-dot"></i></div>
+              <div class="sheet-title">Create<br>with clarity.</div>
+              <div class="sheet-caption">Ideas into action, one page at a time</div>
+              <div class="sheet-lines"><i class="sheet-line"></i><i class="sheet-line"></i><i class="sheet-line"></i></div>
+              <div class="sheet-checks"><i></i><i></i><i></i></div>
+            </div>
+            <div class="showcase-sheet sheet-mid" aria-hidden="true">
+              <div class="sheet-topline"><span>Weekly reset</span><i class="sheet-dot"></i></div>
+              <div class="sheet-title">Make room<br>for what matters.</div>
+              <div class="sheet-caption">A little structure goes a long way</div>
+              <div class="sheet-lines"><i class="sheet-line"></i><i class="sheet-line"></i><i class="sheet-line"></i></div>
+              <div class="sheet-checks"><i></i><i></i><i></i></div>
+            </div>
+            <div class="showcase-sheet sheet-front" aria-hidden="true">
+              <div class="sheet-topline"><span>Business planner</span><i class="sheet-dot"></i></div>
+              <div class="sheet-title">Your next<br>chapter starts<br>with a plan.</div>
+              <div class="sheet-caption">Plan · Focus · Grow</div>
+              <div class="sheet-lines"><i class="sheet-line"></i><i class="sheet-line"></i><i class="sheet-line"></i></div>
+              <div class="sheet-checks"><i></i><i></i><i></i></div>
+            </div>
+            <div class="art-pill pill-top"><span aria-hidden="true">✦</span> Tools for your next big idea</div>
+            <div class="art-pill pill-bottom"><span aria-hidden="true">✓</span> A useful find for every day</div>
+          </div>
+        </div>
+        <div class="trust-row" aria-label="Shopping benefits">
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M4 3.5h8l4 4V17H4V3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 3.5V8h4M7 11h6M7 14h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+            <span><strong>Useful Digital Resources</strong><small>Templates and tools for real tasks</small></span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M10 2.5v3M10 14.5v3M2.5 10h3M14.5 10h3M4.7 4.7l2.1 2.1m6.4 6.4 2.1 2.1m0-10.6-2.1 2.1m-6.4 6.4-2.1 2.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="10" r="3.3" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            <span><strong>Easy Online Access</strong><small>Digital delivery after checkout</small></span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M10 2.5 4 5v4.7c0 3.4 2.4 6.4 6 7.8 3.6-1.4 6-4.4 6-7.8V5l-6-2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m7.2 9.9 1.8 1.8 3.8-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span><strong>Secure Gumroad Checkout</strong><small>Our digital store uses Gumroad</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="section-kicker">Browse your way</p><h2>Shop by category</h2><p class="section-intro">Start with the kind of resource that fits what you want to get done.</p></div>
+        </div>
+        <div class="categories">
+          <a class="category-card" href="#products" data-category-jump="business">
+            <span class="category-icon" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none"><path d="M4 7.5h16M7 4h10a2 2 0 0 1 2 2v14H5V6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 11h8m-8 4h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <strong>Business &amp; Productivity</strong><small>Planners, meeting tools and operating templates</small><span class="cat-arrow">Explore resources →</span>
+          </a>
+          <a class="category-card" href="#products" data-category-jump="marketing">
+            <span class="category-icon" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none"><path d="M4 18V6l13-3v18L4 18Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8 18 2 4h4l-2-3.1M17 8h3a2 2 0 0 1 0 4h-3" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+            <strong>Sales &amp; Marketing</strong><small>Sales posts, social templates and captions</small><span class="cat-arrow">Explore resources →</span>
+          </a>
+          <a class="category-card" href="#products" data-category-jump="planners">
+            <span class="category-icon" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 3v4m8-4v4M4 10h16m-11 4 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <strong>Planners &amp; Trackers</strong><small>Study, budget, wellness and daily focus</small><span class="cat-arrow">Explore resources →</span>
+          </a>
+          <a class="category-card" href="#products" data-category-jump="guides">
+            <span class="category-icon" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v17H7.5A2.5 2.5 0 0 0 5 21.5v-17Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M5 18.5A2.5 2.5 0 0 1 7.5 16H20M9 7h7m-7 3h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <strong>Guides &amp; Learning</strong><small>Practical guides and learning resources</small><span class="cat-arrow">Explore resources →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="section-kicker">Made to help you move forward</p><h2>Explore our digital products</h2><p class="section-intro">Review practical planners, business templates, marketing resources and guides. Purchases and digital delivery are handled through Gumroad.</p></div>
+        </div>
+        <div class="featured-wrap" aria-label="Featured products">
+          <div class="featured-grid">
+            <article class="featured-card">
+              <div class="featured-cover" aria-hidden="true"><span class="cover-number">27</span><span class="cover-label">Plan your year</span></div>
+              <div class="featured-info">
+                <span class="featured-badge"><span aria-hidden="true">✦</span> Featured · Business</span>
+                <h3>The Ultimate Business Planner 2027</h3>
+                <p>A 40-page annual workbook for business goals, monthly planning, cash flow and performance tracking.</p>
+                <div class="featured-foot"><span class="featured-price">$9.99</span><a class="btn btn-small" href="https://homiedeals4u.gumroad.com/l/DBP27" target="_blank" rel="noopener noreferrer">View Product &amp; Buy <span aria-hidden="true">↗</span></a></div>
+              </div>
+            </article>
+            <article class="featured-card">
+              <div class="featured-cover" aria-hidden="true"><span class="cover-number">24</span><span class="cover-label">Promote with purpose</span></div>
+              <div class="featured-info">
+                <span class="featured-badge"><span aria-hidden="true">✦</span> Featured · Marketing</span>
+                <h3>24 Sales Post Templates</h3>
+                <p>Editable PowerPoint layouts in three colour styles for promotions, offers and product posts.</p>
+                <div class="featured-foot"><span class="featured-price">$12.00</span><a class="btn btn-small" href="https://homiedeals4u.gumroad.com/l/SFB" target="_blank" rel="noopener noreferrer">View Product &amp; Buy <span aria-hidden="true">↗</span></a></div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="toolbar" aria-label="Search and filter products">
+          <div class="filter-list" role="group" aria-label="Filter products">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All products</button>
+            <button class="filter-btn" type="button" data-filter="business" aria-pressed="false">Business</button>
+            <button class="filter-btn" type="button" data-filter="marketing" aria-pressed="false">Marketing</button>
+            <button class="filter-btn" type="button" data-filter="planners" aria-pressed="false">Planners</button>
+            <button class="filter-btn" type="button" data-filter="guides" aria-pressed="false">Guides</button>
+            <button class="filter-btn" type="button" data-filter="free" aria-pressed="false">Free</button>
+            <button class="filter-btn" type="button" data-filter="paid" aria-pressed="false">Paid</button>
+            <button class="filter-btn" type="button" data-filter="reset" aria-label="Reset filters">Reset</button>
+          </div>
+          <label class="search-wrap">
+            <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.8" stroke="currentColor" stroke-width="1.7"/><path d="m13.2 13.2 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <input class="search" id="product-search" type="search" placeholder="Search products or keywords" autocomplete="off" aria-label="Search products by name or keyword">
+          </label>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="products-grid" id="product-grid" aria-live="polite"></div>
+        <div class="no-results" id="no-results" role="status"><strong>No products found</strong>Try a different search or reset your filters to browse all products.</div>
+        <p class="price-note">Prices shown are the listed prices provided for these products. Visit Gumroad to review current product details before checkout.</p>
+      </div>
+
+      <div class="wrap free-section" id="free">
+        <div class="free-banner">
+          <div><p class="section-kicker">A little something to get you started</p><h2>Start Here — Get More Value for Free.</h2><p>Try our selected free resources and discover practical tools to help you get started.</p></div>
+          <a class="btn" href="#free-resources">Browse Free Downloads <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="free-grid" id="free-resources">
+          <article class="free-resource"><span class="free-icon" aria-hidden="true">▦</span><h3>Free Instagram Post Templates</h3><p>Three editable designs to preview the Instagram template style.</p><a href="https://homiedeals4u.gumroad.com/l/bthhz" target="_blank" rel="noopener noreferrer">Get Free Download <span aria-hidden="true">↗</span></a></article>
+          <article class="free-resource"><span class="free-icon" aria-hidden="true">✦</span><h3>10 Free Professional Flyer Templates</h3><p>Canva-editable flyer templates for real estate and insurance agents.</p><a href="https://homiedeals4u.gumroad.com/l/pyyzwu" target="_blank" rel="noopener noreferrer">Get Free Download <span aria-hidden="true">↗</span></a></article>
+          <article class="free-resource"><span class="free-icon" aria-hidden="true">✓</span><h3>Free Mini Digital Planner</h3><p>A three-page weekly, goal and budget tracker sample.</p><a href="https://homiedeals4u.gumroad.com/l/Free" target="_blank" rel="noopener noreferrer">Get Free Download <span aria-hidden="true">↗</span></a></article>
+          <article class="free-resource"><span class="free-icon" aria-hidden="true">₦</span><h3>Zero to ₦50k: Beginner Guide</h3><p>A step-by-step beginner guide for readers in Africa.</p><a href="https://homiedeals4u.gumroad.com/l/fyckx" target="_blank" rel="noopener noreferrer">Get Free Download <span aria-hidden="true">↗</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="ai-tools">
+      <div class="wrap">
+        <div class="ai-panel">
+          <div>
+            <span class="ai-mark" aria-hidden="true">✦</span>
+            <p class="section-kicker">AI &amp; Software</p>
+            <h2>Work Smarter with Useful AI &amp; Software Tools.</h2>
+            <p>Discover software and AI tools that can help with productivity, design, marketing and business tasks.</p>
+          </div>
+          <a class="btn btn-light" href="https://appsumo.com/s/1wungub" target="_blank" rel="noopener noreferrer sponsored">Explore AI &amp; Software Deals <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div id="shopping-deals">
+          <div class="section-head deals-heading">
+            <div><p class="section-kicker">Independent affiliate offers</p><h2>Hand-Picked Shopping Deals</h2><p class="section-intro">Browse retailer collections and featured finds. Offers, pricing and availability may change on the retailer's website.</p></div>
+          </div>
+          <p class="affiliate-notice">Affiliate links are clearly identified. These third-party products are not owned by HomiesDeals4U.</p>
+          <div class="deals-grid">
+            <article class="deal-card"><div class="deal-top"><span class="deal-icon" aria-hidden="true">🎁</span><span class="affiliate-label">Affiliate link</span></div><h3>SHEIN New User Offers</h3><p>Browse current offers for new SHEIN shoppers.</p><a class="btn btn-small" href="https://onelink.shein.com/38/5sw11nk11xcu" target="_blank" rel="noopener noreferrer sponsored">Check Current Offer <span aria-hidden="true">↗</span></a></article>
+            <article class="deal-card"><div class="deal-top"><span class="deal-icon" aria-hidden="true">✧</span><span class="affiliate-label">Affiliate link</span></div><h3>SHEIN Women's Picks</h3><p>Explore a curated women's collection from SHEIN.</p><a class="btn btn-small" href="https://onelink.shein.com/38/5sw13cpzjmm5" target="_blank" rel="noopener noreferrer sponsored">Check Current Offer <span aria-hidden="true">↗</span></a></article>
+            <article class="deal-card"><div class="deal-top"><span class="deal-icon" aria-hidden="true">◇</span><span class="affiliate-label">Affiliate link</span></div><h3>SHEIN Men's Picks</h3><p>Browse clothing and picks for men at SHEIN.</p><a class="btn btn-small" href="https://onelink.shein.com/38/5sw0zwf1gvgm" target="_blank" rel="noopener noreferrer sponsored">Check Current Offer <span aria-hidden="true">↗</span></a></article>
+            <article class="deal-card"><div class="deal-top"><span class="deal-icon" aria-hidden="true">◈</span><span class="affiliate-label">Affiliate link</span></div><h3>SHEIN Bags &amp; Shoes</h3><p>Explore bags and footwear from the SHEIN collection.</p><a class="btn btn-small" href="https://onelink.shein.com/38/5sw10xwmnbkj" target="_blank" rel="noopener noreferrer sponsored">Check Current Offer <span aria-hidden="true">↗</span></a></article>
+            <article class="deal-card"><div class="deal-top"><span class="deal-icon" aria-hidden="true">✿</span><span class="affiliate-label">Affiliate link</span></div><h3>SHEIN Beauty</h3><p>Discover beauty products in the SHEIN collection.</p><a class="btn btn-small" href="https://onelink.shein.com/38/5sw0zapp9obm" target="_blank" rel="noopener noreferrer sponsored">Check Current Offer <span aria-hidden="true">↗</span></a></article>
+            <article class="deal-card"><div class="deal-top"><span class="deal-icon" aria-hidden="true">♡</span><span class="affiliate-label">Affiliate link</span></div><h3>SHEIN Kids &amp; Baby</h3><p>Browse kids' and baby items from SHEIN.</p><a class="btn btn-small" href="https://onelink.shein.com/38/5sw0y3b0sgv6" target="_blank" rel="noopener noreferrer sponsored">Check Current Offer <span aria-hidden="true">↗</span></a></article>
+            <article class="deal-card"><div class="deal-top"><span class="deal-icon" aria-hidden="true">⌘</span><span class="affiliate-label">Affiliate link</span></div><h3>SHEIN Technology</h3><p>Explore the technology collection at SHEIN.</p><a class="btn btn-small" href="https://onelink.shein.com/38/5sw0wzuehyrg" target="_blank" rel="noopener noreferrer sponsored">Check Current Offer <span aria-hidden="true">↗</span></a></article>
+            <article class="deal-card"><div class="deal-top"><span class="deal-icon" aria-hidden="true">⌂</span><span class="affiliate-label">Affiliate link</span></div><h3>SHEIN Kitchen &amp; Dining</h3><p>Find kitchen and dining items from SHEIN.</p><a class="btn btn-small" href="https://onelink.shein.com/38/5sw0vyctebtv" target="_blank" rel="noopener noreferrer sponsored">Check Current Offer <span aria-hidden="true">↗</span></a></article>
+          </div>
+
+          <div class="section-head deals-heading">
+            <div><p class="section-kicker">Featured physical products</p><h2>Useful Finds for Home &amp; Everyday</h2></div>
+          </div>
+          <div class="physical-grid">
+            <article class="physical-card">
+              <div class="physical-art" aria-hidden="true">▱</div>
+              <div class="physical-copy"><span class="affiliate-label">Affiliate link · SHEIN</span><h3>Glass Casserole Dish · 1.9QT</h3><p>Borosilicate glass dish with lid and sturdy handles. The supplied product details describe it for oven and microwave use.</p><a class="btn btn-small" href="https://onelink.shein.com/39/5tab4np9smxs" target="_blank" rel="noopener noreferrer sponsored">Check Current Offer <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="physical-card">
+              <div class="physical-art" aria-hidden="true">♨</div>
+              <div class="physical-copy"><span class="affiliate-label">Affiliate link · SHEIN</span><h3>Electric Hot Pot · 1.5L Ramen Cooker</h3><p>Compact electric cooker for ramen, pasta, soup and eggs. The supplied details mention auto shut-off and use in dorms, offices and travel.</p><a class="btn btn-small" href="https://onelink.shein.com/39/5ta8atpuiox7" target="_blank" rel="noopener noreferrer sponsored">Check Current Offer <span aria-hidden="true">↗</span></a></div>
+            </article>
+          </div>
+          <div class="trials-card">
+            <div class="trials-title"><span class="trials-icon" aria-hidden="true">✦</span><span><strong>Discover Free Trials &amp; Special Offers</strong><small>See available offers at the third-party partner.</small></span></div>
+            <a class="btn btn-small btn-outline" href="https://yazing.com/topdeals/freetrials/Neverlies" target="_blank" rel="noopener noreferrer sponsored">Explore Free Offers <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <p class="disclosure">Affiliate disclosure: Some links in this section are affiliate links. HomiesDeals4U may earn a commission when you make a qualifying purchase through these links, at no additional cost to you. Affiliate products and offers are provided by third parties, not HomiesDeals4U.</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="about-brand-card" aria-label="HomiesDeals4U HD brand mark"><span class="about-mark" aria-hidden="true">HD</span></div>
+          <div class="about-copy">
+            <p class="section-kicker">A little about us</p>
+            <h2>Smart Deals. Real Value.</h2>
+            <p>HomiesDeals4U brings together practical digital resources, business templates, productivity tools and selected shopping offers in one convenient place.</p>
+            <p>Our goal is to help individuals, creators and businesses discover useful resources, make informed choices and get more value online.</p>
+            <div class="about-motto">SMART DEALS. REAL VALUE.</div>
+          </div>
+        </div>
+        <div class="value-grid">
+          <article class="value-card"><span class="value-icon" aria-hidden="true">▤</span><h3>Useful Digital Resources</h3><p>Explore planners, business templates, marketing resources and learning guides.</p></article>
+          <article class="value-card"><span class="value-icon" aria-hidden="true">↗</span><h3>Easy Online Access</h3><p>Digital purchases are processed and delivered through Gumroad after checkout.</p></article>
+          <article class="value-card"><span class="value-icon" aria-hidden="true">✓</span><h3>Secure Gumroad Checkout</h3><p>Our digital product checkout is handled through Gumroad. Third-party offers have their own checkout and delivery terms.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="contact">
+      <div class="wrap">
+        <div class="contact-panel">
+          <div><p class="section-kicker">We'd love to hear from you</p><h2>Contact HomiesDeals4U</h2><p>Questions about our digital resources? Get in touch by email or WhatsApp.</p></div>
+          <div class="contact-actions">
+            <a class="btn" href="mailto:homiesdeals4u@gmail.com">Email Us <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="https://api.whatsapp.com/send?phone=2348038186967" target="_blank" rel="noopener noreferrer">WhatsApp Us <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="social-links" aria-label="Follow HomiesDeals4U">
+          <a class="social-link" href="https://instagram.com/Homiesdeals4u" target="_blank" rel="noopener noreferrer" aria-label="Instagram, Homiesdeals4u"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
+          <a class="social-link" href="https://tiktok.com/@Homiesdeals4u" target="_blank" rel="noopener noreferrer" aria-label="TikTok, @Homiesdeals4u"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 3v11.2a4.2 4.2 0 1 1-3.6-4.15M14 6c1 2.8 2.8 4.2 6 4.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>TikTok</a>
+          <a class="social-link" href="https://pinterest.com/Homiesdeals4u" target="_blank" rel="noopener noreferrer" aria-label="Pinterest, Homiesdeals4u"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-1.1 0-2.5.3-3.7l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.8 0 1.2.6 1.2 1.4 0 .8-.5 2.1-.8 3.3-.2 1 .5 1.8 1.5 1.8 1.8 0 3.1-1.9 3.1-4.6 0-2.4-1.7-4.1-4.2-4.1-2.9 0-4.6 2.2-4.6 4.5 0 .9.3 1.9.8 2.4l.2.9-.3 1.1c0 .2-.2.3-.5.2-1.3-.6-2.1-2.4-2.1-3.9 0-3.2 2.3-6.2 6.7-6.2 3.5 0 6.2 2.5 6.2 5.8 0 3.5-2.2 6.4-5.3 6.4-1 0-2-.6-2.4-1.2l-.7 2.6c-.3 1-.9 2-1.3 2.7A9 9 0 1 0 12 3Z" fill="currentColor"/></svg>Pinterest</a>
+          <a class="social-link" href="https://youtube.com/@Homiesdeals4u" target="_blank" rel="noopener noreferrer" aria-label="YouTube, @Homiesdeals4u"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 7.2a2.5 2.5 0 0 0-1.7-1.8C17.8 5 12 5 12 5s-5.8 0-7.3.4A2.5 2.5 0 0 0 3 7.2 26 26 0 0 0 2.6 12 26 26 0 0 0 3 16.8a2.5 2.5 0 0 0 1.7 1.8c1.5.4 7.3.4 7.3.4s5.8 0 7.3-.4a2.5 2.5 0 0 0 1.7-1.8 26 26 0 0 0 .4-4.8 26 26 0 0 0-.4-4.8Z" stroke="currentColor" stroke-width="1.6"/><path d="m10 15 5-3-5-3v6Z" fill="currentColor"/></svg>YouTube</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="#home" aria-label="HomiesDeals4U home">
+            <span class="brand-mark" aria-hidden="true">HD</span>
+            <span><span class="brand-name">HomiesDeals4U</span><span class="brand-tagline">SMART DEALS. REAL VALUE.</span></span>
+          </a>
+          <p class="footer-about">Practical digital resources, business templates, productivity tools and selected offers to help you work smarter and get more value online.</p>
+          <div class="footer-social" aria-label="Social media">
+            <a href="https://instagram.com/Homiesdeals4u" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="6.5" r="1" fill="currentColor"/></svg></a>
+            <a href="https://tiktok.com/@Homiesdeals4u" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 3v11.2a4.2 4.2 0 1 1-3.6-4.15M14 6c1 2.8 2.8 4.2 6 4.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="https://pinterest.com/Homiesdeals4u" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-1.1 0-2.5.3-3.7l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.8 0 1.2.6 1.2 1.4 0 .8-.5 2.1-.8 3.3-.2 1 .5 1.8 1.5 1.8 1.8 0 3.1-1.9 3.1-4.6 0-2.4-1.7-4.1-4.2-4.1-2.9 0-4.6 2.2-4.6 4.5 0 .9.3 1.9.8 2.4l.2.9-.3 1.1c0 .2-.2.3-.5.2-1.3-.6-2.1-2.4-2.1-3.9 0-3.2 2.3-6.2 6.7-6.2 3.5 0 6.2 2.5 6.2 5.8 0 3.5-2.2 6.4-5.3 6.4-1 0-2-.6-2.4-1.2l-.7 2.6c-.3 1-.9 2-1.3 2.7A9 9 0 1 0 12 3Z" fill="currentColor"/></svg></a>
+            <a href="https://youtube.com/@Homiesdeals4u" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 7.2a2.5 2.5 0 0 0-1.7-1.8C17.8 5 12 5 12 5s-5.8 0-7.3.4A2.5 2.5 0 0 0 3 7.2 26 26 0 0 0 2.6 12 26 26 0 0 0 3 16.8a2.5 2.5 0 0 0 1.7 1.8c1.5.4 7.3.4 7.3.4s5.8 0 7.3-.4a2.5 2.5 0 0 0 1.7-1.8 26 26 0 0 0 .4-4.8 26 26 0 0 0-.4-4.8Z" stroke="currentColor" stroke-width="1.6"/><path d="m10 15 5-3-5-3v6Z" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+        <div><h2>Quick links</h2><nav class="footer-links" aria-label="Footer navigation">
+          <a href="#home">Home</a><a href="#products">Digital Products</a><a href="#free">Free Downloads</a>
+          <a href="#ai-tools">AI &amp; Software</a><a href="#shopping-deals">Shopping Deals</a><a href="#about">About</a><a href="#contact">Contact</a>
+        </nav></div>
+        <div class="footer-contact"><h2>Get in touch</h2>
+          <a href="mailto:homiesdeals4u@gmail.com">homiesdeals4u@gmail.com</a>
+          <a href="https://api.whatsapp.com/send?phone=2348038186967" target="_blank" rel="noopener noreferrer">WhatsApp HomiesDeals4U</a>
+          <a class="footer-store" href="https://homiedeals4u.gumroad.com/" target="_blank" rel="noopener noreferrer">Official Gumroad store ↗</a>
+        </div>
+      </div>
+      <p class="footer-disclosure">Some links on this website are affiliate links. HomiesDeals4U may earn a commission when you make a qualifying purchase through these links, at no additional cost to you.</p>
+      <div class="copyright"><span>© 2026 HomiesDeals4U. All rights reserved.</span><a href="https://homiedeals4u.gumroad.com/" target="_blank" rel="noopener noreferrer">Visit our official Gumroad store ↗</a></div>
+    </div>
+  </footer>
+  <noscript><div class="noscript">JavaScript is required to display and filter the digital product catalogue. Enable JavaScript to browse the 21 products.</div></noscript>
+  <script>
+    const products = [
+      { name: "The Ultimate Business Planner 2027", category: "business", categoryLabel: "Business & Productivity", price: "$9.99", url: "https://homiedeals4u.gumroad.com/l/DBP27", description: "40-page annual workbook for business goals, monthly planning, cash flow and performance tracking.", visual: "2027", glyph: "✓", keywords: "annual goals monthly workbook cash flow performance planning", featured: true },
+      { name: "The Complete Business Planner", category: "business", categoryLabel: "Business & Productivity", price: "$12.00", url: "https://homiedeals4u.gumroad.com/l/40PLN", description: "40-page undated digital and printable planner for teams, offices and agencies.", visual: "40P", glyph: "▤", keywords: "undated digital printable teams office agency workbook" },
+      { name: "Business Operations Kit", category: "business", categoryLabel: "Business & Productivity", price: "$12.00", url: "https://homiedeals4u.gumroad.com/l/nnponu", description: "20 templates covering agendas, planners, trackers, newsletters and more.", visual: "20+", glyph: "▧", keywords: "operations agenda planner tracker newsletter toolkit" },
+      { name: "10 Business Meeting Agenda Templates", category: "business", categoryLabel: "Business & Productivity", price: "$7.00", url: "https://homiedeals4u.gumroad.com/l/wajev", description: "Meeting formats for HR, sales, projects, strategy and executive sessions.", visual: "10", glyph: "▦", keywords: "agenda HR sales projects strategy executive meetings" },
+      { name: "10 Editable Meeting Agenda Templates", category: "business", categoryLabel: "Business & Productivity", price: "$7.00", url: "https://homiedeals4u.gumroad.com/l/jgjrmb", description: "Structured, editable meeting agenda templates for more organised meetings.", visual: "10", glyph: "✎", keywords: "editable structured organized meetings agenda" },
+      { name: "24 Sales Post Templates", category: "marketing", categoryLabel: "Sales & Marketing", price: "$12.00", url: "https://homiedeals4u.gumroad.com/l/SFB", description: "Editable PowerPoint layouts in three colour styles for promotions, offers and product posts.", visual: "24", glyph: "✦", keywords: "sales promotion marketing offer powerpoint social media", featured: true },
+      { name: "30 Instagram Post Templates", category: "marketing", categoryLabel: "Sales & Marketing", price: "$12.00", url: "https://homiedeals4u.gumroad.com/l/ylldp", description: "Editable social post designs for brands and content creators.", visual: "30", glyph: "▦", keywords: "instagram social media post designs brand creator" },
+      { name: "50 Social Media Captions", category: "marketing", categoryLabel: "Sales & Marketing", price: "$9.00", url: "https://homiedeals4u.gumroad.com/l/epuner", description: "Copy-ready captions for real estate and insurance agents.", visual: "50", glyph: "“", keywords: "copy-ready captions real estate insurance agents" },
+      { name: "Free Instagram Post Templates", category: "marketing", categoryLabel: "Sales & Marketing", price: "FREE", url: "https://homiedeals4u.gumroad.com/l/bthhz", description: "Three editable designs to preview the Instagram template style.", visual: "3", glyph: "▦", keywords: "free sample instagram social post design", free: true },
+      { name: "10 Free Professional Flyer Templates", category: "marketing", categoryLabel: "Sales & Marketing", price: "FREE", url: "https://homiedeals4u.gumroad.com/l/pyyzwu", description: "Canva-editable flyer templates for real estate and insurance agents.", visual: "10", glyph: "✦", keywords: "free canva flyer real estate insurance agents", free: true },
+      { name: "Habit & Wellness Tracker", category: "planners", categoryLabel: "Planners & Trackers", price: "$7.00", url: "https://homiedeals4u.gumroad.com/l/vppkcm", description: "Digital PDF tracker for GoodNotes and Notability.", visual: "♥", glyph: "✓", keywords: "habit wellness health pdf goodnotes notability" },
+      { name: "Student Academic Planner", category: "planners", categoryLabel: "Planners & Trackers", price: "$7.00", url: "https://homiedeals4u.gumroad.com/l/rjqep", description: "Digital PDF planner for study schedules and academic organisation.", visual: "A+", glyph: "✎", keywords: "student school study schedule academic organization pdf" },
+      { name: "Budget & Finance Tracker", category: "planners", categoryLabel: "Planners & Trackers", price: "$7.00", url: "https://homiedeals4u.gumroad.com/l/wodvoq", description: "Digital PDF for organising a personal budget and tracking finances.", visual: "$", glyph: "↗", keywords: "budget finance personal money pdf tracker" },
+      { name: "Undated Weekly & Monthly Planner", category: "planners", categoryLabel: "Planners & Trackers", price: "$7.00", url: "https://homiedeals4u.gumroad.com/l/zogxtm", description: "Flexible digital PDF planner that can be used in any year.", visual: "W/M", glyph: "▤", keywords: "weekly monthly flexible digital pdf calendar" },
+      { name: "ADHD Focus Daily Planner", category: "planners", categoryLabel: "Planners & Trackers", price: "$7.00", url: "https://homiedeals4u.gumroad.com/l/lnvbs", description: "Digital PDF daily planner for organising tasks and priorities.", visual: "FOCUS", glyph: "◎", keywords: "adhd focus daily task priorities pdf" },
+      { name: "Free Mini Digital Planner", category: "planners", categoryLabel: "Planners & Trackers", price: "FREE", url: "https://homiedeals4u.gumroad.com/l/Free", description: "Three-page weekly, goal and budget tracker sample.", visual: "3P", glyph: "✓", keywords: "free mini planner weekly goal budget tracker sample", free: true },
+      { name: "Digital Notebook", category: "planners", categoryLabel: "Planners & Trackers", price: "$3.00+", url: "https://homiedeals4u.gumroad.com/l/gnbtvk", description: "Printable PDF journal for notes, meetings, school and work.", visual: "✎", glyph: "▤", keywords: "printable pdf journal notes meeting school work" },
+      { name: "Zero to ₦50k: Beginner Guide", category: "guides", categoryLabel: "Guides & Learning", price: "FREE", url: "https://homiedeals4u.gumroad.com/l/fyckx", description: "A step-by-step beginner guide for readers in Africa.", visual: "₦", glyph: "↗", keywords: "zero 50k beginner guide africa step by step", free: true },
+      { name: "The Halal Income Playbook", category: "guides", categoryLabel: "Guides & Learning", price: "$17.00", url: "https://homiedeals4u.gumroad.com/l/Halal", description: "A guide to building an online income in a halal way.", visual: "✦", glyph: "▤", keywords: "online income halal guide business" },
+      { name: "Barakah — The Blueprint", category: "guides", categoryLabel: "Guides & Learning", price: "$9.00+", url: "https://homiedeals4u.gumroad.com/l/wlgkz", description: "A digital guide focused on purposeful and meaningful living.", visual: "ب", glyph: "✦", keywords: "barakah purposeful meaningful living guide" },
+      { name: "Arabic Alphabet for Kids", category: "guides", categoryLabel: "Guides & Learning", price: "$5.00+", url: "https://homiedeals4u.gumroad.com/l/Kids", description: "Alif-to-Ya learning workbook with animals for young learners.", visual: "أ ب", glyph: "♡", keywords: "arabic alphabet kids learning workbook alif ya animals" }
+    ];
+
+    const grid = document.getElementById("product-grid");
+    const search = document.getElementById("product-search");
+    const noResults = document.getElementById("no-results");
+    const resultCount = document.getElementById("result-count");
+    const filterButtons = [...document.querySelectorAll(".filter-btn")];
+    let activeFilter = "all";
+
+    function productCard(product) {
+      const card = document.createElement("article");
+      card.className = `product-card${product.free ? " is-free" : ""}`;
+      card.dataset.category = product.category;
+      card.dataset.free = String(Boolean(product.free));
+      const visual = document.createElement("div");
+      visual.className = "product-visual";
+      visual.setAttribute("aria-hidden", "true");
+      visual.innerHTML = `<span class="cover-eyebrow">${product.categoryLabel}</span><span class="art-number">${product.visual}</span><span class="art-glyph">${product.glyph}</span>${product.free ? '<span class="free-stamp">FREE DOWNLOAD</span>' : ""}`;
+
+      const body = document.createElement("div");
+      body.className = "product-body";
+      const meta = document.createElement("div");
+      meta.className = "product-meta";
+      meta.innerHTML = `<span class="product-category">${product.categoryLabel}</span><span class="product-kind">${product.free ? "Free resource" : "Digital product"}</span>`;
+      const title = document.createElement("h3");
+      title.textContent = product.name;
+      const description = document.createElement("p");
+      description.textContent = product.description;
+      const bottom = document.createElement("div");
+      bottom.className = "product-bottom";
+      const price = document.createElement("span");
+      price.className = "product-price";
+      price.textContent = product.price;
+      const link = document.createElement("a");
+      link.className = "buy-link";
+      link.href = product.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.innerHTML = product.free ? 'Get Free Download <span aria-hidden="true">↗</span>' : 'View Product &amp; Buy <span aria-hidden="true">↗</span>';
+      bottom.append(price, link);
+      body.append(meta, title, description, bottom);
+      card.append(visual, body);
+      return card;
+    }
+
+    function updateProducts() {
+      const term = search.value.trim().toLocaleLowerCase();
+      const shownProducts = products.filter((product) => {
+        const categoryMatch = !["business", "marketing", "planners", "guides"].includes(activeFilter) || product.category === activeFilter;
+        const typeMatch = activeFilter === "free" ? Boolean(product.free) : activeFilter === "paid" ? !product.free : true;
+        const searchable = `${product.name} ${product.description} ${product.categoryLabel} ${product.keywords}`.toLocaleLowerCase();
+        return categoryMatch && typeMatch && searchable.includes(term);
+      });
+      grid.replaceChildren(...shownProducts.map(productCard));
+      noResults.style.display = shownProducts.length ? "none" : "block";
+      resultCount.textContent = `Showing ${shownProducts.length} of ${products.length} digital products`;
+    }
+
+    function setFilter(filter) {
+      activeFilter = filter;
+      filterButtons.forEach((button) => {
+        const selected = button.dataset.filter === filter || (filter === "all" && button.dataset.filter === "all");
+        button.setAttribute("aria-pressed", String(selected));
+      });
+      updateProducts();
+    }
+
+    filterButtons.forEach((button) => button.addEventListener("click", () => {
+      setFilter(button.dataset.filter === "reset" ? "all" : button.dataset.filter);
+      if (button.dataset.filter === "reset") search.value = "";
+      updateProducts();
+    }));
+    search.addEventListener("input", updateProducts);
+    document.querySelectorAll("[data-category-jump]").forEach((link) => {
+      link.addEventListener("click", () => setFilter(link.dataset.categoryJump));
+    });
+    document.querySelector(".free-banner a").addEventListener("click", () => {
+      search.value = "";
+      setFilter("free");
+    });
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mainNav = document.getElementById("main-nav");
+    function closeMenu() {
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation menu");
+      mainNav.classList.remove("is-open");
+    }
+    menuToggle.addEventListener("click", () => {
+      const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+      menuToggle.setAttribute("aria-expanded", String(!isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+      mainNav.classList.toggle("is-open", !isOpen);
+    });
+    mainNav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeMenu();
+    });
+    updateProducts();
+  </script>
+</body>
+</html>
